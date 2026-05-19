@@ -1,0 +1,8 @@
+interface:
+  display_name: "爆款产品文案"
+  short_description: "Turn new products into reusable viral promo copy"
+  default_prompt: "Use $viral-product-copy to turn this product brief into a high-energy Chinese promo script in the same style as the reference copy."
+
+policy:
+  allow_implicit_invocation: true
+
